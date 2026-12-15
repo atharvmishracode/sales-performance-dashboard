@@ -1,0 +1,24 @@
+order_id,order_date,customer_id,segment,region,product_id,product_name,category,sub_category,quantity,discount,sales_amount,profit_amount,reject_reason
+ORD-2025-NULL11,2025-06-10,,Consumer,West,PRD-101,ProBook 15 Ultra Laptop,Technology,Laptops,3,0.1,183600.0,33474.05,NULL_CRITICAL_FIELD
+ORD-2025-NULL07,2025-07-22,,Consumer,South,PRD-105,ErgoMax Mesh Office Chair,Furniture,Chairs,1,0.0,18500.0,3253.18,NULL_CRITICAL_FIELD
+ORD-2025-NULL12,2025-06-08,,Consumer,North,PRD-109,A4 Premium Copy Paper (Case),Office Supplies,Paper,4,0.15,8160.0,2122.77,NULL_CRITICAL_FIELD
+ORD-2025-NULL04,2025-08-26,CUST-0494,Corporate,East,PRD-101,ProBook 15 Ultra Laptop,Technology,Laptops,1,0.15,,9404.26,NULL_CRITICAL_FIELD
+ORD-2025-NULL06,2025-09-06,CUST-0578,Corporate,West,PRD-114,Docking Station USB-C 12-in-1,Technology,Accessories,5,0.0,,14771.6,NULL_CRITICAL_FIELD
+ORD-2025-NULL05,2025-04-10,CUST-0634,Home Office,North,PRD-112,Gel Rollerball Pen Set (50pk),Office Supplies,Art & Writing,1,0.2,,281.08,NULL_CRITICAL_FIELD
+ORD-2025-NULL03,2025-12-03,CUST-0208,Corporate,East,PRD-114,Docking Station USB-C 12-in-1,Technology,Accessories,2,0.2,,2903.91,NULL_CRITICAL_FIELD
+ORD-2025-NULL01,2025-08-16,CUST-0357,Corporate,East,PRD-110,Heavy-Duty Thermal Label Maker,Office Supplies,Appliances,1,0.15,,1285.75,NULL_CRITICAL_FIELD
+ORD-2025-NULL08,2025-06-05,,Consumer,West,PRD-101,ProBook 15 Ultra Laptop,Technology,Laptops,3,0.0,204000.0,42813.02,NULL_CRITICAL_FIELD
+ORD-2025-NULL10,2025-10-11,,Home Office,West,PRD-103,LaserJet Pro MFP Printer,Technology,Peripherals,1,0.0,24000.0,4378.25,NULL_CRITICAL_FIELD
+ORD-2025-NULL09,2025-10-05,,Corporate,West,PRD-108,Executive Conference Table,Furniture,Tables,1,0.1,37800.0,3772.67,NULL_CRITICAL_FIELD
+ORD-2025-NULL02,2025-04-10,CUST-0086,Corporate,East,PRD-106,Standing Desk Pro Dual-Motor,Furniture,Tables,4,0.0,,21906.22,NULL_CRITICAL_FIELD
+ORD-2025-NEG11,2025-06-13,CUST-0120,Consumer,South,PRD-101,ProBook 15 Ultra Laptop,Technology,Laptops,2,0.0,-136000.0,-34643.61,NEGATIVE_OR_ZERO_AMOUNT
+ORD-2025-NEG06,2025-03-21,CUST-0082,Consumer,East,PRD-103,LaserJet Pro MFP Printer,Technology,Peripherals,2,0.0,-48000.0,-9158.56,NEGATIVE_OR_ZERO_AMOUNT
+ORD-2025-NEG04,2025-03-17,CUST-0296,Corporate,East,PRD-101,ProBook 15 Ultra Laptop,Technology,Laptops,1,0.0,-68000.0,-16336.35,NEGATIVE_OR_ZERO_AMOUNT
+ORD-2025-NEG02,2025-03-23,CUST-0433,Corporate,West,PRD-111,Archival Binder Bulk Pack,Office Supplies,Binders,5,0.1,-8325.0,-2636.05,NEGATIVE_OR_ZERO_AMOUNT
+ORD-2025-NEG03,2025-09-05,CUST-0249,Consumer,East,PRD-102,"SmartView 27"" 4K Monitor",Technology,Monitors,1,0.1,-25650.0,-3983.55,NEGATIVE_OR_ZERO_AMOUNT
+ORD-2025-NEG07,2025-12-16,CUST-0600,Corporate,North,PRD-116,Shredder Cross-Cut 12-Sheet,Office Supplies,Appliances,1,0.15,-9775.0,-1794.07,NEGATIVE_OR_ZERO_AMOUNT
+ORD-2025-NEG10,2025-02-19,CUST-0411,Home Office,West,PRD-103,LaserJet Pro MFP Printer,Technology,Peripherals,1,0.05,-22800.0,-4616.35,NEGATIVE_OR_ZERO_AMOUNT
+ORD-2025-NEG05,2025-01-02,CUST-0355,Consumer,South,PRD-114,Docking Station USB-C 12-in-1,Technology,Accessories,2,0.05,-17480.0,-4642.89,NEGATIVE_OR_ZERO_AMOUNT
+ORD-2025-NEG01,2025-06-13,CUST-0398,Consumer,East,PRD-102,"SmartView 27"" 4K Monitor",Technology,Monitors,1,0.05,-27075.0,-6140.16,NEGATIVE_OR_ZERO_AMOUNT
+ORD-2025-NEG09,2025-05-09,CUST-0306,Consumer,East,PRD-107,Modular 4-Drawer File Cabinet,Furniture,Storage,1,0.1,-12780.0,-1352.49,NEGATIVE_OR_ZERO_AMOUNT
+ORD-2025-NEG08,2025-12-15,CUST-0032,Consumer,East,PRD-102,"SmartView 27"" 4K Monitor",Technology,Monitors,1,0.0,-28500.0,-5929.31,NEGATIVE_OR_ZERO_AMOUNT
